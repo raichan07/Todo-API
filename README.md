@@ -7,6 +7,7 @@
 
 ## Setup Frontend
 - npm install
+- npm run build
 - npm run dev
 
 # Todo List App (Laravel + React)
